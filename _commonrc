@@ -8,6 +8,7 @@ source ~/.aliases
 test -d "$HOME/bin" && PATH="$HOME/bin:$PATH"
 test -d "$HOME/.bin" && PATH="$HOME/.bin:$PATH"
 test -d "$HOME/devel/bin" && PATH="$HOME/devel/bin:$PATH"
+test -d "$HOME/.cargo/bin" && PATH="$HOME/.cargo/bin:$PATH"
 
 #--------------------
 # Pager and Editor
