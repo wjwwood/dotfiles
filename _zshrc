@@ -73,12 +73,9 @@ export PATH="/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin"
 
 unsetopt share_history
 
-source ~/.commonrc
-if command -v pyenv 1>/dev/null 2>&1; then
-  eval "$(pyenv init -)"
-fi
-
 export PATH="/opt/homebrew/bin:$PATH"
+source ~/.commonrc
+
 export OPENSSL_ROOT_DIR=$(brew --prefix openssl)
 
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
