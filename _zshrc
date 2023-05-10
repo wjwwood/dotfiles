@@ -73,10 +73,10 @@ export PATH="/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin"
 
 unsetopt share_history
 
-export PATH="/opt/homebrew/bin:$PATH"
+test -d "/opt/homebrew/bin" && export PATH="/opt/homebrew/bin:$PATH"
 source ~/.commonrc
 
-export OPENSSL_ROOT_DIR=$(brew --prefix openssl)
+test -d "/opt/homebrew/bin" && export OPENSSL_ROOT_DIR=$(brew --prefix openssl)
 
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 

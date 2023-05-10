@@ -125,8 +125,9 @@ export ROS_DOMAIN_ID=87
 
 export GPG_TTY=$(tty)
 
-export PYENV_ROOT="$HOME/.pyenv"
-command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
-eval "$(pyenv init -)"
+HAVE_PYENV=$(command -v pyenv)
+test -n "$HAVE_PYENV" && export PYENV_ROOT="$HOME/.pyenv"
+test -n "$HAVE_PYENV" && command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
+test -n "$HAVE_PYENV" && eval "$(pyenv init -)"
 
 
