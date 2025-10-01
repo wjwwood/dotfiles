@@ -109,6 +109,16 @@ fi
 # Closing Notes/User Specific
 # ---------------------------
 
+# Cloudtop sshfs
+cloudtop_sshfs() {
+	local MOUNT_DIR="$HOME/mount/cloudtop"
+	local REMOTE_DIR="/usr/local/google/home/$USER"
+	local REMOTE_HOST="$USER.c.googlers.com"
+
+	mkdir -p "$MOUNT_DIR"
+	sshfs "$REMOTE_HOST":"$REMOTE_DIR" "$MOUNT_DIR" && echo "run 'diskutil unmount \"$MOUNT_DIR\"' to unmount"
+}
+
 # ROS Stuff
 test -r $HOME/.rosrc && . $HOME/.rosrc
 

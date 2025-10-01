@@ -1,7 +1,7 @@
 [user]
 	name = William Woodall
-	email = william@osrfoundation.org
-	signingkey = A8E776C771A20D63
+	email = wjwwood@intrinsic.ai
+	signingkey = D6690D7AF9FDBF1C
 
 [core]
     pager = cat
